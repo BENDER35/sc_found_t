@@ -1,0 +1,66 @@
+# Didactic guide: sc-found-t
+
+[Español](README.md) · [English](README_EN.md) · [Bable/Asturianu](README_AST.md) · [Guía ES](GUIA_DIDACTICA.md) · [Guía EN](GUIA_DIDACTICA_EN.md) · [Guía AST](GUIA_DIDACTICA_AST.md)
+
+## Goal
+
+Learn how to use `run.py` step by step, understand each option and verify the result.
+
+## Before you start
+
+Searches for public contact emails from YouTube and Twitch channels to propose collaborations. It only reads what the creator already publishes: the channel bio, the "Contact" link YouTube shows in the About tab, and the public contact pages of the websites the creator links to.
+
+## Step 1. Prepare the environment
+
+```bash
+git clone https://github.com/BENDER35/sc_found_.git
+cd sc_found_
+chmod +x run.py
+```
+
+## Step 2. Test safely
+
+Run the help or dry-run mode first (if available) and read the output:
+
+```bash
+./run.py --help
+```
+
+## Step 3. Run a real case
+
+```bash
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+.venv/bin/python run.py @mkbhd
+.venv/bin/python run.py "@mkbhd @DotCSV twitch.tv/ibai"
+.venv/bin/python run.py input/example.txt -o out
+.venv/bin/python run.py @mkbhd --no-crawl
+```
+
+## Step 4. Verify
+
+- Check the generated files and terminal output.
+- Run `git status` to confirm no unexpected changes.
+- If something fails, rerun with `--help` and review the requirements.
+
+## Exercises
+
+1. Run the script with each main option and note the differences.
+2. Change one parameter and explain how the result changes.
+3. Restore the initial state with `git checkout -- .`.
+
+## Troubleshooting
+
+| Symptom | Action |
+|---|---|
+| `Permission denied` | `chmod +x run.py` |
+| Missing Python module | `python3 -m pip install <module>` |
+| Mirror not syncing | Check `GITLAB_TOKEN` / `GH_TOKEN` secrets |
+
+## Glossary
+
+- **script**: file with instructions to automate a task.
+- **mirror**: identical copy of the repository on another platform.
+- **dry-run**: simulation that changes nothing.
+
+For more context: Searches for public contact emails from YouTube and Twitch channels to propose collaborations. It only reads what the creator already publishes: the channel bio, the "Contact" link YouTube shows in the About tab, and the public contact pages of the websites the creator links to..

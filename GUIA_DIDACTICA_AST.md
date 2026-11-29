@@ -1,0 +1,66 @@
+# Guía didáctica: sc-found-t
+
+[Español](README.md) · [English](README_EN.md) · [Bable/Asturianu](README_AST.md) · [Guía ES](GUIA_DIDACTICA.md) · [Guía EN](GUIA_DIDACTICA_EN.md) · [Guía AST](GUIA_DIDACTICA_AST.md)
+
+## Oxetivu
+
+Aprender a usar `run.py` pasu a pasu, entender cada opción y comprobar el resultáu.
+
+## Antes d’empezar
+
+Searches for public contact emails from YouTube and Twitch channels to propose collaborations. It only reads what the creator already publishes: the channel bio, the "Contact" link YouTube shows in the About tab, and the public contact pages of the websites the creator links to.
+
+## Pasu 1. Preparar l’entornu
+
+```bash
+git clone https://github.com/BENDER35/sc_found_.git
+cd sc_found_
+chmod +x run.py
+```
+
+## Pasu 2. Probar de forma segura
+
+Executa primero l’ayuda o’l modo simulación (si esiste) y llee la salida:
+
+```bash
+./run.py --help
+```
+
+## Pasu 3. Executar un casu real
+
+```bash
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+.venv/bin/python run.py @mkbhd
+.venv/bin/python run.py "@mkbhd @DotCSV twitch.tv/ibai"
+.venv/bin/python run.py input/example.txt -o out
+.venv/bin/python run.py @mkbhd --no-crawl
+```
+
+## Pasu 4. Comprobar
+
+- Mira los ficheros xeneraos y la salida de terminal.
+- Usa `git status` pa confirmar que nun hai cambeos inesperaos.
+- Si da fallu, vuelve executar con `--help` y revisa los requisitos.
+
+## Exercicios
+
+1. Executa el script con cada opción principal y anota les diferencies.
+2. Cambia un parámetru y esplica cómo cambia’l resultáu.
+3. Restaura l’estáu inicial con `git checkout -- .`.
+
+## Problemes habituales
+
+| Síntoma | Aición |
+|---|---|
+| `Permission denied` | `chmod +x run.py` |
+| Falta un módulu de Python | `python3 -m pip install <módulu>` |
+| L’espeyu nun sincroniza | Comprueba los secretos `GITLAB_TOKEN` / `GH_TOKEN` |
+
+## Glosariu
+
+- **script**: ficheru con instrucciones pa automatizar una xera.
+- **espeyu**: copia idéntica del repositoriu n’otra plataforma.
+- **dry-run**: simulación que nun cambia nada.
+
+Pa más contestu: Searches for public contact emails from YouTube and Twitch channels to propose collaborations. It only reads what the creator already publishes: the channel bio, the "Contact" link YouTube shows in the About tab, and the public contact pages of the websites the creator links to..

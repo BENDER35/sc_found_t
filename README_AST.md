@@ -1,0 +1,65 @@
+# sc-found-t
+
+[Español](README.md) · [English](README_EN.md) · [Bable/Asturianu](README_AST.md) · [Guía ES](GUIA_DIDACTICA.md) · [Guía EN](GUIA_DIDACTICA_EN.md) · [Guía AST](GUIA_DIDACTICA_AST.md)
+
+> Documentación en castellán, inglés y bable/asturianu.
+
+## Descripción
+
+Searches for public contact emails from YouTube and Twitch channels to propose collaborations. It only reads what the creator already publishes: the channel bio, the "Contact" link YouTube shows in the About tab, and the public contact pages of the websites the creator links to.
+
+## Ficheros principales
+
+- `run.py`
+- `src/scfoundt/cli.py`
+- `src/scfoundt/config.py`
+- `src/scfoundt/crawler.py`
+- `src/scfoundt/discover.py`
+- `src/scfoundt/export.py`
+- `src/scfoundt/extract.py`
+- `src/scfoundt/fetcher.py`
+- `src/scfoundt/models.py`
+- `src/scfoundt/pipeline.py`
+- `src/scfoundt/twitch.py`
+- `src/scfoundt/youtube.py`
+
+
+## Requisitos
+
+- Git y un terminal con Bash (Linux, macOS o WSL).
+- Python 3 o PowerShell, según el script.
+- Permisos d’execución: `chmod +x *.sh`.
+
+## Instalación
+
+```bash
+git clone https://github.com/BENDER35/sc_found_.git
+cd sc_found_
+chmod +x *.sh scripts/*.sh 2>/dev/null || true
+```
+
+## Usu
+
+```bash
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+.venv/bin/python run.py @mkbhd
+.venv/bin/python run.py "@mkbhd @DotCSV twitch.tv/ibai"
+.venv/bin/python run.py input/example.txt -o out
+.venv/bin/python run.py @mkbhd --no-crawl
+```
+
+Usa siempres `--help` pa ver les opciones reales.
+
+## Espeyu automáticu
+
+Sincronización bidireccional GitHub ↔ GitLab con GitHub Actions y GitLab CI. Los tokens guárden(se) como secretos (`GITLAB_TOKEN` en GitHub, `GH_TOKEN` en GitLab).
+
+- GitHub: `BENDER35/sc_found_`
+- GitLab: `BENDER_5000/sc_found_`
+
+Pa forzar una sincronización manual, executa `scripts/mirror-to-gitlab.sh` o `scripts/mirror-to-github.sh`.
+
+## Llicencia
+
+Mira el ficheru `LICENSE` del repositoriu.
