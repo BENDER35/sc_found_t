@@ -64,3 +64,9 @@ python3 -m venv .venv
 - **dry-run**: simulación que nun cambia nada.
 
 Pa más contestu: Searches for public contact emails from YouTube and Twitch channels to propose collaborations. It only reads what the creator already publishes: the channel bio, the "Contact" link YouTube shows in the About tab, and the public contact pages of the websites the creator links to..
+
+## Apéndiz: Windows
+
+1. Instala WSL2 con `wsl --install` y trabaya dende la distro Ubuntu.
+2. Pa sincronizar espeyos dende PowerShell, define `GITLAB_TOKEN` o `GH_TOKEN` y executa’l `.ps1` correspondiente en `scripts/`.
+3. Comprueba’l resultáu con `git status` y `git ls-remote` en dambes plataformes.

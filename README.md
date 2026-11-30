@@ -119,3 +119,17 @@ It's the honest thing: the site administrator can see who you are and ask you to
 - Only visits public pages, respecting `robots.txt` (unless you explicitly disable it) and with a delay per domain.
 - Contact data **published for business contact**. Nothing from filtered records, purchased databases or guessed mailboxes.
 - Always include an unsubscribe link in your first email and do not make massive sends without consent.
+
+## Uso en Windows
+
+- **WSL2 (recomendado):** `wsl --install`, después abre Ubuntu y ejecuta los scripts `.sh` como en Linux.
+- **PowerShell nativo:** los scripts de espejo tienen versión `.ps1` en `scripts/`:
+
+```powershell
+$env:GITLAB_TOKEN = "tu-token-de-gitlab"
+.\scripts\mirror-to-gitlab.ps1
+$env:GH_TOKEN = "tu-token-de-github"
+.\scripts\mirror-to-github.ps1
+```
+
+- Si el script principal solo existe en Bash, ejecútalo desde WSL o Git Bash.
