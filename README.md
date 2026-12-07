@@ -1,4 +1,9 @@
-# sc-found-t
+# Mirror Status
+- GitHub: https://github.com/BENDER35/sc_found_t
+- GitLab: https://gitlab.com/BENDER_5000/sc_found_t
+
+This project is mirrored between GitHub and GitLab for backup and accessibility.
+
 
 Searches for **public contact emails** from YouTube and Twitch channels to propose collaborations. It only reads what the creator already publishes: the channel bio, the "Contact" link YouTube shows in the *About* tab, and the public contact pages of the websites the creator links to.
 
