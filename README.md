@@ -169,3 +169,20 @@ $env:GH_TOKEN = "tu-token-de-github"
 ```
 
 Los repositorios de destino ya vienen configurados en `mirror.json`; también puedes indicarlos con `--repo=owner/name.git`.
+
+<!-- PLATAFORMAS:INICIO -->
+## Plataformas: Windows · Android (APK) · Termux y espejo GitHub <-> GitLab
+
+| Plataforma | Versión en este repo | Uso |
+|---|---|---|
+| Linux | Programa principal del repo (`run.py`) | Ejecuta el programa como indica el README principal |
+| Windows | `windows/sc-found-t.cmd` / `windows/sc-found-t.ps1` | `powershell -ExecutionPolicy Bypass -File windows\sc-found-t.ps1 --list` · `windows\sc-found-t.cmd` |
+| Android (APK) | `android/sc-found-t.apk` (WebView + puente a Termux) | Instala el APK y pulsa «Ejecutar en Termux» (requiere Termux de F-Droid) |
+| Termux | `termux/sc-found-t.sh` | `bash termux/sc-found-t.sh --install` · `bash termux/sc-found-t.sh --list` · `bash termux/sc-found-t.sh --run 1` |
+
+- **Espejo bidireccional automático:** GitHub: https://github.com/BENDER35/sc_found_t · GitLab: https://gitlab.com/BENDER_5000/sc_found_t
+- GitLab → GitHub: *push mirror* nativo de GitLab (Settings → Repository → Mirroring) + respaldo `mirror-pull-gitlab.yml`.
+- GitHub → GitLab: workflow `mirror-to-gitlab.yml` + `scripts/mirror.sh --to gitlab` (sin `--force`; si diverge, avisa).
+- Verificar sin escribir: `bash scripts/mirror.sh --to gitlab --verify` y `bash scripts/mirror.sh --to github --verify`.
+- Detalle completo y comandos de compilación: [`PLATAFORMAS.md`](PLATAFORMAS.md).
+<!-- PLATAFORMAS:FIN -->
